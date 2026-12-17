@@ -1,0 +1,3 @@
+# synthetic fixture, written by hand to exercise a code path. Not captured output.
+ext4 262144 2 - Live 0x0000000000000000
+nls_ascii 16384 1 ext4, Live 0x0000000000000000

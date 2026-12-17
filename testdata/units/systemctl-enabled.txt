@@ -1,0 +1,30 @@
+# captured on modal 2026-12-17 09:13 UTC by sandbox
+# command: systemctl list-unit-files --state=enabled --no-pager --no-legend
+apport-autoreport.path      enabled enabled
+apparmor.service            enabled enabled
+avahi-daemon.service        enabled enabled
+e2scrub_reap.service        enabled enabled
+getty@.service              enabled enabled
+lm-sensors.service          enabled enabled
+ModemManager.service        enabled enabled
+networkd-dispatcher.service enabled enabled
+sysstat.service             enabled enabled
+systemd-pstore.service      enabled enabled
+systemd-resolved.service    enabled enabled
+systemd-timesyncd.service   enabled enabled
+udisks2.service             enabled enabled
+unattended-upgrades.service enabled enabled
+wpa_supplicant.service      enabled enabled
+apport-forward.socket       enabled enabled
+avahi-daemon.socket         enabled enabled
+remote-fs.target            enabled enabled
+apport-autoreport.timer     enabled enabled
+apt-daily-upgrade.timer     enabled enabled
+apt-daily.timer             enabled enabled
+dpkg-db-backup.timer        enabled enabled
+e2scrub_all.timer           enabled enabled
+fstrim.timer                enabled enabled
+man-db.timer                enabled enabled
+motd-news.timer             enabled enabled
+sysstat-collect.timer       enabled enabled
+sysstat-summary.timer       enabled enabled

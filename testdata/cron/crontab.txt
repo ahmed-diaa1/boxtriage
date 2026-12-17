@@ -1,0 +1,3 @@
+# captured on modal 2026-12-17 09:13 UTC by sandbox
+# command: crontab -l
+/dev/fd/3: line 4: crontab: command not found

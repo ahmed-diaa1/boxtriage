@@ -1,0 +1,3 @@
+# captured on modal 2026-12-17 09:12 UTC by sandbox
+# command: id
+uid=1000(sandbox) gid=1000(sandbox) groups=1000(sandbox)

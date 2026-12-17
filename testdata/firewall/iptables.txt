@@ -1,0 +1,3 @@
+# captured on modal 2026-12-17 09:13 UTC by sandbox
+# command: iptables -S
+/dev/fd/3: line 4: iptables: command not found

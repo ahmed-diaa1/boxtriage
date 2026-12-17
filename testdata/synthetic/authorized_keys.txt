@@ -1,0 +1,2 @@
+# synthetic fixture, written by hand to exercise a code path. Not captured output.
+ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIExampleKeyForTests sandbox@laptop

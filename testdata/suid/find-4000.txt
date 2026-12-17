@@ -1,0 +1,19 @@
+# captured on modal 2026-12-17 09:13 UTC by sandbox
+# command: find /usr /bin /sbin /opt /lib -xdev -perm -4000 -type f -print
+/usr/lib/dbus-1.0/dbus-daemon-launch-helper
+/usr/lib/xorg/Xorg.wrap
+/usr/lib/openssh/ssh-keysign
+/usr/bin/chfn
+/usr/bin/chsh
+/usr/bin/fusermount3
+/usr/bin/gpasswd
+/usr/bin/mount
+/usr/bin/newgrp
+/usr/bin/passwd
+/usr/bin/pkexec
+/usr/bin/su
+/usr/bin/sudo
+/usr/bin/umount
+/usr/libexec/polkit-agent-helper-1
+/usr/share/code/chrome-sandbox
+/opt/google/chrome/chrome-sandbox

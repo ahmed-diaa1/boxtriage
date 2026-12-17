@@ -1,0 +1,3 @@
+# captured on modal 2026-12-17 09:12 UTC by sandbox
+# command: uname -a
+Linux modal 7.3.4 #a0043496f847 SMP PREEMPT Mon Dec 14 22:58:00 UTC 2026 x86_64 x86_64 x86_64 GNU/Linux

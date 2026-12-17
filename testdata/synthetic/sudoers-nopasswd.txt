@@ -1,0 +1,4 @@
+# synthetic fixture, written by hand to exercise a code path. Not captured output.
+Defaults	env_reset
+root	ALL=(ALL:ALL) ALL
+sandbox	ALL=(ALL) NOPASSWD: ALL

@@ -1,0 +1,4 @@
+# captured on modal 2026-12-17 09:13 UTC by sandbox
+# command: ss -tulpn
+Netid State  Recv-Q Send-Q Local Address:Port Peer Address:PortProcess
+tcp   LISTEN 0      4096               *:8080            *:*    users:(("agent-exec-serv",pid=813,fd=3))

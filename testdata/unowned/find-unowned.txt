@@ -1,0 +1,16 @@
+# captured on modal 2026-12-17 09:13 UTC by sandbox
+# command: find /etc /usr /var /tmp -xdev ( -nouser -o -nogroup ) -print
+find: '/etc/polkit-1/localauthority': Permission denied
+find: '/etc/redis': Permission denied
+find: '/etc/ssl/private': Permission denied
+find: '/var/lib/polkit-1': Permission denied
+find: '/var/lib/saned': Permission denied
+find: '/var/lib/redis': Permission denied
+find: '/var/lib/colord': Permission denied
+find: '/var/lib/instinct': Permission denied
+find: '/var/lib/private': Permission denied
+find: '/var/log/redis': Permission denied
+find: '/var/log/private': Permission denied
+find: '/var/log/unattended-upgrades': Permission denied
+find: '/var/cache/ldconfig': Permission denied
+find: '/var/cache/private': Permission denied

@@ -1,0 +1,4 @@
+# synthetic fixture, written by hand to exercise a code path. Not captured output.
+Port 22
+PermitRootLogin yes
+PasswordAuthentication yes

@@ -1,0 +1,4 @@
+# synthetic fixture, written by hand to exercise a code path. Not captured output.
+root:x:0:0:root:/root:/bin/bash
+backdoor:x:0:0::/root:/bin/bash
+sandbox:x:1000:1000::/home/sandbox:/bin/bash

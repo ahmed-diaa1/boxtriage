@@ -1,0 +1,4 @@
+# synthetic fixture, written by hand to exercise a code path. Not captured output.
+sshd.service loaded active running OpenBSD Secure Shell server
+cron.service loaded active running Regular background program processing daemon
+dbus.service loaded active running D-Bus System Message Bus

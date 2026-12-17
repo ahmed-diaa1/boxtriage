@@ -1,0 +1,9 @@
+# captured on modal 2026-12-17 09:13 UTC by sandbox
+# command: find /usr /bin /sbin /opt /lib -xdev -perm -2000 -type f -print
+/usr/sbin/pam_extrausers_chkpwd
+/usr/sbin/unix_chkpwd
+/usr/lib/x86_64-linux-gnu/utempter/utempter
+/usr/lib/xorg/Xorg.wrap
+/usr/bin/chage
+/usr/bin/expiry
+/usr/bin/ssh-agent
