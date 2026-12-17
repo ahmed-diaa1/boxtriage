@@ -335,6 +335,14 @@ go test ./...
 
 Nothing outside the standard library. Go 1.22 or newer.
 
+## CI
+
+The workflow is in `ci/ci.yml`: gofmt, `go vet`, `go test`, a build, then a
+real `collect` and `verify` on the runner. It sits outside
+`.github/workflows/` because the token that published this repository cannot
+create workflow files, and GitHub rejects the whole push when one is included.
+`ci/README.md` has the one command that moves it in.
+
 ## Tests
 
 ```
