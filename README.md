@@ -347,10 +347,17 @@ create workflow files, and GitHub rejects the whole push when one is included.
 
 ```
 $ go test ./...
+ok  	github.com/ahmed-diaa1/boxtriage/cmd/boxtriage
 ok  	github.com/ahmed-diaa1/boxtriage/internal/bundle
 ok  	github.com/ahmed-diaa1/boxtriage/internal/check
 ok  	github.com/ahmed-diaa1/boxtriage/internal/report
 ```
+
+The command line has its own tests: `checks` has to describe all sixteen
+checks and end with the count, so `boxtriage checks` and `CHECKS.md` cannot
+drift apart; `verify` has to accept a bundle that was just written and return
+non-zero for one that is not there; and a command line that makes no sense
+returns the usage exit code instead of a stack of output.
 
 The fixtures under `testdata/` are captured output from a real machine, plus
 the empty and broken cases: a `systemctl` that has no systemd behind it, a
